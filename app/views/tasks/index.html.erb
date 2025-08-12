@@ -1,0 +1,5 @@
+<h1>My Tasks</h1>
+<p><% @tasks.each do |task| %></p>
+<%=link_to task.title, task_path(task)%>
+<% end %>
+<p><%= link_to "+ Add New Task +", new_task_path, class: 'btn btn-primary'%></p>
